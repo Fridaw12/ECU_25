@@ -1,0 +1,12 @@
+../Core/Src/can_custom.c:37:6:CAN_Send	48	static
+../Core/Src/can_custom.c:62:6:CAN_APPS	24	static
+../Core/Src/can_custom.c:72:6:CAN_BSE1	24	static
+../Core/Src/can_custom.c:82:6:CAN_BSE2	24	static
+../Core/Src/can_custom.c:93:6:CAN_PEDAL_INTERLOCK	24	static
+../Core/Src/can_custom.c:135:6:CAN_TQ	16	static
+../Core/Src/can_custom.c:154:6:CAN_log	24	static
+../Core/Src/can_custom.c:160:6:CAN_tempmode	16	static
+../Core/Src/can_custom.c:166:6:CAN_dispmode	16	static
+../Core/Src/can_custom.c:176:6:CAN1_test	16	static
+../Core/Src/can_custom.c:187:6:CAN_MCU_read_init	24	static
+../Core/Src/can_custom.c:204:6:HAL_CAN_RxFifo0MsgPendingCallback	56	static

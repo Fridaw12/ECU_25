@@ -1,0 +1,7 @@
+../Core/Src/plausibility_checks.c:47:13:detect_apps_fault	2
+../Core/Src/plausibility_checks.c:62:13:detect_bse1_fault	3
+../Core/Src/plausibility_checks.c:73:13:detect_bse2_fault	3
+../Core/Src/plausibility_checks.c:83:13:report_fault	5
+../Core/Src/plausibility_checks.c:107:13:no_faults_heartbeat	1
+../Core/Src/plausibility_checks.c:123:6:update_systemstates	14
+../Core/Src/plausibility_checks.c:246:6:check_pedals_plausibility	7

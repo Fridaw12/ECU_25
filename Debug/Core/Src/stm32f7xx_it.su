@@ -1,0 +1,16 @@
+../Core/Src/stm32f7xx_it.c:86:10:get_free_ram	16	static
+../Core/Src/stm32f7xx_it.c:100:6:NMI_Handler	4	static
+../Core/Src/stm32f7xx_it.c:115:6:HardFault_Handler	4	static
+../Core/Src/stm32f7xx_it.c:130:6:MemManage_Handler	4	static
+../Core/Src/stm32f7xx_it.c:145:6:BusFault_Handler	4	static
+../Core/Src/stm32f7xx_it.c:160:6:UsageFault_Handler	4	static
+../Core/Src/stm32f7xx_it.c:175:6:SVC_Handler	4	static
+../Core/Src/stm32f7xx_it.c:188:6:DebugMon_Handler	4	static
+../Core/Src/stm32f7xx_it.c:201:6:PendSV_Handler	4	static
+../Core/Src/stm32f7xx_it.c:214:6:SysTick_Handler	8	static
+../Core/Src/stm32f7xx_it.c:235:6:EXTI4_IRQHandler	8	static
+../Core/Src/stm32f7xx_it.c:249:6:EXTI9_5_IRQHandler	8	static
+../Core/Src/stm32f7xx_it.c:263:6:TIM6_DAC_IRQHandler	8	static
+../Core/Src/stm32f7xx_it.c:277:6:TIM7_IRQHandler	8	static
+../Core/Src/stm32f7xx_it.c:318:6:HAL_GPIO_EXTI_Callback	24	static
+../Core/Src/stm32f7xx_it.c:372:6:HAL_TIM_PeriodElapsedCallback	16	static

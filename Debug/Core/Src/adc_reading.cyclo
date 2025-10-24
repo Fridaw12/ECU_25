@@ -1,0 +1,6 @@
+../Core/Src/adc_reading.c:32:10:read_adc_channel	5
+../Core/Src/adc_reading.c:72:6:update_apps_from_adc	6
+../Core/Src/adc_reading.c:102:6:update_bse_from_adc	6
+../Core/Src/adc_reading.c:138:13:shift_and_store	2
+../Core/Src/adc_reading.c:156:17:average_array	2
+../Core/Src/adc_reading.c:169:6:update_rsw_from_adc	1

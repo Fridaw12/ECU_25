@@ -1,0 +1,2 @@
+../Core/Src/sensor_calibration.c:71:6:APPS_Calibrate	1
+../Core/Src/sensor_calibration.c:96:6:BSE_Calibrate	1
